@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IPL 2026 Ticket Booking — My Ticket Bookings.">
+  <title>My Ticket Bookings | IPL 2026 Ticket Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#home" aria-label="IPL 2026 Ticket Booking home">
+        <span class="brand-mark" aria-hidden="true">26</span>
+        <span class="brand-name">IPL 2026 Ticket Booking</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="about.html#about">About</a></li>
+          <li><a href="matches.html#matches">Matches</a></li>
+          <li><a href="booking.html#booking">Book Ticket</a></li>
+          <li><a href="my-bookings.html#my-bookings">My Bookings</a></li>
+          <li><a href="guidelines.html#guidelines">Guidelines</a></li>
+        </ul>
+        <a class="nav-cta" href="booking.html#booking">Get Tickets <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section schedule-section" id="my-bookings" aria-labelledby="my-bookings-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Keep your plans in one place</p>
+            <h2 class="section-heading" id="my-bookings-title">My Ticket Bookings</h2>
+            <p class="section-intro">Your demo bookings will appear here after you confirm the form.</p>
+            <p id="booking-status" class="booking-status" hidden></p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Your ticket bookings</caption>
+            <thead>
+              <tr>
+                <th scope="col">Booking</th>
+                <th scope="col">Match</th>
+                <th scope="col">Date &amp; Time</th>
+                <th scope="col">Stand</th>
+                <th scope="col">Tickets</th>
+                <th scope="col">Total</th>
+              </tr>
+            </thead>
+            <tbody id="bookings-body">
+              <tr id="empty-bookings">
+                <td class="empty-state" colspan="6">No bookings yet. Choose a match to get started.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Matchday IPL Ticket Booking Demo. Unofficial fan-made project.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
